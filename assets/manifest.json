@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "nota": "Generado por assets-src/procesar.py. status: real | pendiente.",
+  "assets": {
+    "cover": {
+      "tipo": "portada",
+      "status": "real",
+      "origen": "assets-src/codex/portada.png",
+      "variantes": [
+        {
+          "src": "/assets/ui/portada-1536.webp",
+          "w": 1536,
+          "h": 1024,
+          "kb": 183
+        },
+        {
+          "src": "/assets/ui/portada-900.webp",
+          "w": 900,
+          "h": 600,
+          "kb": 84
+        }
+      ]
+    },
+    "scene-exterior": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-exterior.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/exterior-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 350
+        },
+        {
+          "src": "/assets/scenes/exterior-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 159
+        }
+      ]
+    },
+    "scene-vestibulo": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-vestibulo.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/vestibulo-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 341
+        },
+        {
+          "src": "/assets/scenes/vestibulo-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 153
+        }
+      ]
+    },
+    "scene-sala-lectura": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-sala-lectura.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/sala-lectura-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 335
+        },
+        {
+          "src": "/assets/scenes/sala-lectura-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 154
+        }
+      ]
+    },
+    "char-protagonista": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-protagonista.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/protagonista-neutral-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-vera": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-vera.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/vera-neutral-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 22
+        }
+      ]
+    },
+    "char-buho": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-buho.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/buho-neutral-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 17
+        }
+      ]
+    },
+    "item-carta": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-carta.png",
+      "variantes": [
+        {
+          "src": "/assets/items/carta-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 14
+        }
+      ]
+    },
+    "item-llave": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-llave.png",
+      "variantes": [
+        {
+          "src": "/assets/items/llave-bronce-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 13
+        }
+      ]
+    },
+    "item-lupa": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-lupa.png",
+      "variantes": [
+        {
+          "src": "/assets/items/lupa-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 15
+        }
+      ]
+    },
+    "scene-archivo": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-archivo.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/archivo-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 344
+        },
+        {
+          "src": "/assets/scenes/archivo-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 153
+        }
+      ]
+    },
+    "scene-despacho": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-despacho.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/despacho-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 351
+        },
+        {
+          "src": "/assets/scenes/despacho-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 159
+        }
+      ]
+    },
+    "scene-pasillo-retratos": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-pasillo-retratos.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/pasillo-retratos-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 284
+        },
+        {
+          "src": "/assets/scenes/pasillo-retratos-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 127
+        }
+      ]
+    },
+    "scene-sala-mapas": {
+      "tipo": "escena",
+      "status": "real",
+      "origen": "assets-src/codex/escena-sala-mapas.png",
+      "variantes": [
+        {
+          "src": "/assets/scenes/sala-mapas-1536.webp",
+          "w": 1536,
+          "h": 864,
+          "kb": 340
+        },
+        {
+          "src": "/assets/scenes/sala-mapas-960.webp",
+          "w": 960,
+          "h": 540,
+          "kb": 148
+        }
+      ]
+    },
+    "char-bibliotecario": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-bibliotecario.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/bibliotecario-neutral-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-guardian": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-guardian.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/guardian-neutral-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 19
+        }
+      ]
+    },
+    "item-pluma": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-pluma.png",
+      "variantes": [
+        {
+          "src": "/assets/items/pluma-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 10
+        }
+      ]
+    },
+    "item-pergamino": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-pergamino.png",
+      "variantes": [
+        {
+          "src": "/assets/items/pergamino-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 17
+        }
+      ]
+    },
+    "item-fragmentos": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-fragmentos-mapa.png",
+      "variantes": [
+        {
+          "src": "/assets/items/fragmentos-mapa-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 21
+        }
+      ]
+    },
+    "item-brujula": {
+      "tipo": "objeto",
+      "status": "real",
+      "origen": "assets-src/codex/objeto-brujula.png",
+      "variantes": [
+        {
+          "src": "/assets/items/brujula-256.webp",
+          "w": 256,
+          "h": 256,
+          "kb": 16
+        }
+      ]
+    },
+    "char-protagonista-alegria": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-protagonista-alegria.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/protagonista-alegria-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 19
+        }
+      ]
+    },
+    "char-protagonista-sorpresa": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-protagonista-sorpresa.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/protagonista-sorpresa-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 19
+        }
+      ]
+    },
+    "char-protagonista-preocupacion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-protagonista-preocupacion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/protagonista-preocupacion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 19
+        }
+      ]
+    },
+    "char-protagonista-confusion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-protagonista-confusion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/protagonista-confusion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 18
+        }
+      ]
+    },
+    "char-vera-alegria": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-vera-alegria.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/vera-alegria-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-vera-sorpresa": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-vera-sorpresa.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/vera-sorpresa-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-vera-preocupacion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-vera-preocupacion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/vera-preocupacion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-vera-confusion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-vera-confusion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/vera-confusion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 18
+        }
+      ]
+    },
+    "char-buho-alegria": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-buho-alegria.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/buho-alegria-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 17
+        }
+      ]
+    },
+    "char-buho-sorpresa": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-buho-sorpresa.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/buho-sorpresa-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 17
+        }
+      ]
+    },
+    "char-buho-preocupacion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-buho-preocupacion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/buho-preocupacion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 16
+        }
+      ]
+    },
+    "char-buho-confusion": {
+      "tipo": "retrato-encuadrado",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-buho-confusion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/buho-confusion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 15
+        }
+      ]
+    },
+    "char-bibliotecario-alegria": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-bibliotecario-alegria.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/bibliotecario-alegria-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 20
+        }
+      ]
+    },
+    "char-bibliotecario-sorpresa": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-bibliotecario-sorpresa.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/bibliotecario-sorpresa-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 21
+        }
+      ]
+    },
+    "char-bibliotecario-preocupacion": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-bibliotecario-preocupacion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/bibliotecario-preocupacion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 18
+        }
+      ]
+    },
+    "char-bibliotecario-confusion": {
+      "tipo": "retrato",
+      "status": "real",
+      "origen": "assets-src/codex/retrato-bibliotecario-confusion.png",
+      "variantes": [
+        {
+          "src": "/assets/characters/bibliotecario-confusion-384.webp",
+          "w": 384,
+          "h": 384,
+          "kb": 19
+        }
+      ]
+    }
+  }
+}
